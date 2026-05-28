@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "notifyfecrypt",
+        "uuid": 26438814,
+        "checksum": "ukcsuj"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
